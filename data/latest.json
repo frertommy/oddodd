@@ -10036,12 +10036,16 @@
       "category": "financial",
       "unit": "index",
       "data_source": "fred",
-      "latest_value": 19.26,
-      "latest_timestamp": "2026-12-01",
-      "previous_value": 21.96,
-      "change_percent": -12.295081967213111,
-      "change_absolute": -2.6999999999999993,
+      "latest_value": 18.38,
+      "latest_timestamp": "2026-12-02",
+      "previous_value": 19.26,
+      "change_percent": -4.5690550363447695,
+      "change_absolute": -0.8800000000000026,
       "history": [
+        {
+          "value": 18.38,
+          "timestamp": "2026-12-02"
+        },
         {
           "value": 19.26,
           "timestamp": "2026-12-01"
@@ -11485,10 +11489,6 @@
         {
           "value": 15.78,
           "timestamp": "2025-07-10"
-        },
-        {
-          "value": 15.94,
-          "timestamp": "2025-07-09"
         }
       ]
     },
@@ -24452,14 +24452,18 @@
       "category": "government",
       "unit": "count",
       "data_source": "fred",
-      "latest_value": 189000.0,
-      "latest_timestamp": "2026-11-21",
-      "previous_value": 202000.0,
-      "change_percent": -6.435643564356436,
-      "change_absolute": -13000.0,
+      "latest_value": 181000.0,
+      "latest_timestamp": "2026-11-28",
+      "previous_value": 191000.0,
+      "change_percent": -5.2356020942408374,
+      "change_absolute": -10000.0,
       "history": [
         {
-          "value": 189000.0,
+          "value": 181000.0,
+          "timestamp": "2026-11-28"
+        },
+        {
+          "value": 191000.0,
           "timestamp": "2026-11-21"
         },
         {
@@ -25913,10 +25917,6 @@
         {
           "value": 247000.0,
           "timestamp": "2019-12-07"
-        },
-        {
-          "value": 231000.0,
-          "timestamp": "2019-11-30"
         }
       ]
     },
@@ -27395,7 +27395,7 @@
       ]
     }
   ],
-  "exported_at": "2026-12-03T12:21:39.464230",
+  "exported_at": "2026-12-03T15:14:44.478506",
   "total_markets": 20,
   "markets_with_data": 19
 }
