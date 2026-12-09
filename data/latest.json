@@ -7176,12 +7176,16 @@
       "category": "financial",
       "unit": "index",
       "data_source": "fred",
-      "latest_value": 50420.61,
-      "latest_timestamp": "2026-12-07",
-      "previous_value": 50760.79,
-      "change_percent": -0.6701629348164209,
-      "change_absolute": -340.1800000000003,
+      "latest_value": 50738.8,
+      "latest_timestamp": "2026-12-08",
+      "previous_value": 50420.61,
+      "change_percent": 0.6310713019933759,
+      "change_absolute": 318.1900000000023,
       "history": [
+        {
+          "value": 50738.8,
+          "timestamp": "2026-12-08"
+        },
         {
           "value": 50420.61,
           "timestamp": "2026-12-07"
@@ -8589,10 +8593,6 @@
         {
           "value": 44254.78,
           "timestamp": "2025-07-16"
-        },
-        {
-          "value": 44023.29,
-          "timestamp": "2025-07-15"
         }
       ]
     },
@@ -11499,11 +11499,15 @@
       "unit": "percent",
       "data_source": "fred",
       "latest_value": 5.01,
-      "latest_timestamp": "2026-12-04",
-      "previous_value": 5.08,
-      "change_percent": -1.3779527559055174,
-      "change_absolute": -0.07000000000000028,
+      "latest_timestamp": "2026-12-07",
+      "previous_value": 5.01,
+      "change_percent": 0.0,
+      "change_absolute": 0.0,
       "history": [
+        {
+          "value": 5.01,
+          "timestamp": "2026-12-07"
+        },
         {
           "value": 5.01,
           "timestamp": "2026-12-04"
@@ -12899,10 +12903,6 @@
         {
           "value": 4.5,
           "timestamp": "2025-07-15"
-        },
-        {
-          "value": 4.43,
-          "timestamp": "2025-07-14"
         }
       ]
     },
@@ -12913,11 +12913,15 @@
       "unit": "percent",
       "data_source": "fred",
       "latest_value": 4.79,
-      "latest_timestamp": "2026-12-04",
-      "previous_value": 4.86,
-      "change_percent": -1.4403292181070015,
-      "change_absolute": -0.07000000000000028,
+      "latest_timestamp": "2026-12-07",
+      "previous_value": 4.79,
+      "change_percent": 0.0,
+      "change_absolute": 0.0,
       "history": [
+        {
+          "value": 4.79,
+          "timestamp": "2026-12-07"
+        },
         {
           "value": 4.79,
           "timestamp": "2026-12-04"
@@ -14313,10 +14317,6 @@
         {
           "value": 3.95,
           "timestamp": "2025-07-15"
-        },
-        {
-          "value": 3.9,
-          "timestamp": "2025-07-14"
         }
       ]
     },
@@ -14327,11 +14327,23 @@
       "unit": "percent",
       "data_source": "fred",
       "latest_value": 3.89,
-      "latest_timestamp": "2026-12-04",
+      "latest_timestamp": "2026-12-07",
       "previous_value": 3.89,
       "change_percent": 0.0,
       "change_absolute": 0.0,
       "history": [
+        {
+          "value": 3.89,
+          "timestamp": "2026-12-07"
+        },
+        {
+          "value": 3.89,
+          "timestamp": "2026-12-06"
+        },
+        {
+          "value": 3.89,
+          "timestamp": "2026-12-05"
+        },
         {
           "value": 3.89,
           "timestamp": "2026-12-04"
@@ -15779,18 +15791,6 @@
         {
           "value": 3.89,
           "timestamp": "2025-12-08"
-        },
-        {
-          "value": 3.89,
-          "timestamp": "2025-12-07"
-        },
-        {
-          "value": 3.89,
-          "timestamp": "2025-12-06"
-        },
-        {
-          "value": 3.89,
-          "timestamp": "2025-12-05"
         }
       ]
     },
@@ -28809,7 +28809,7 @@
       ]
     }
   ],
-  "exported_at": "2026-12-08T21:09:52.773933",
+  "exported_at": "2026-12-09T00:28:23.923564",
   "total_markets": 20,
   "markets_with_data": 20
 }
