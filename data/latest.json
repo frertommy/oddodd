@@ -10036,12 +10036,16 @@
       "category": "financial",
       "unit": "index",
       "data_source": "fred",
-      "latest_value": 21.83,
-      "latest_timestamp": "2026-12-08",
-      "previous_value": 23.26,
-      "change_percent": -6.14789337919176,
-      "change_absolute": -1.4300000000000033,
+      "latest_value": 20.73,
+      "latest_timestamp": "2026-12-09",
+      "previous_value": 21.83,
+      "change_percent": -5.038937242327064,
+      "change_absolute": -1.0999999999999979,
       "history": [
+        {
+          "value": 20.73,
+          "timestamp": "2026-12-09"
+        },
         {
           "value": 21.83,
           "timestamp": "2026-12-08"
@@ -11485,10 +11489,6 @@
         {
           "value": 16.52,
           "timestamp": "2025-07-17"
-        },
-        {
-          "value": 17.16,
-          "timestamp": "2025-07-16"
         }
       ]
     },
@@ -18688,12 +18688,16 @@
       "category": "economic",
       "unit": "index",
       "data_source": "fred",
-      "latest_value": 337.476,
-      "latest_timestamp": "2026-10-01",
-      "previous_value": 336.298,
-      "change_percent": 0.35028456904293137,
-      "change_absolute": 1.1779999999999973,
+      "latest_value": 337.196,
+      "latest_timestamp": "2026-11-01",
+      "previous_value": 337.476,
+      "change_percent": -0.08296886297098838,
+      "change_absolute": -0.2799999999999727,
       "history": [
+        {
+          "value": 337.196,
+          "timestamp": "2026-11-01"
+        },
         {
           "value": 337.476,
           "timestamp": "2026-10-01"
@@ -20145,10 +20149,6 @@
         {
           "value": 157.0,
           "timestamp": "1996-07-01"
-        },
-        {
-          "value": 156.7,
-          "timestamp": "1996-06-01"
         }
       ]
     },
@@ -25866,12 +25866,16 @@
       "category": "government",
       "unit": "count",
       "data_source": "fred",
-      "latest_value": 181000.0,
-      "latest_timestamp": "2026-11-28",
-      "previous_value": 191000.0,
-      "change_percent": -5.2356020942408374,
-      "change_absolute": -10000.0,
+      "latest_value": 193000.0,
+      "latest_timestamp": "2026-12-05",
+      "previous_value": 181000.0,
+      "change_percent": 6.629834254143646,
+      "change_absolute": 12000.0,
       "history": [
+        {
+          "value": 193000.0,
+          "timestamp": "2026-12-05"
+        },
         {
           "value": 181000.0,
           "timestamp": "2026-11-28"
@@ -27327,10 +27331,6 @@
         {
           "value": 236000.0,
           "timestamp": "2019-12-14"
-        },
-        {
-          "value": 247000.0,
-          "timestamp": "2019-12-07"
         }
       ]
     },
@@ -28809,7 +28809,7 @@
       ]
     }
   ],
-  "exported_at": "2026-12-10T12:19:17.854805",
+  "exported_at": "2026-12-10T15:12:31.925632",
   "total_markets": 20,
   "markets_with_data": 20
 }
