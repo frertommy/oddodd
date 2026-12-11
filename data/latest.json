@@ -5750,12 +5750,16 @@
       "category": "financial",
       "unit": "index",
       "data_source": "fred",
-      "latest_value": 7258.07,
-      "latest_timestamp": "2026-12-09",
-      "previous_value": 7257.08,
-      "change_percent": 0.013641850441221286,
-      "change_absolute": 0.9899999999997817,
+      "latest_value": 7046.57,
+      "latest_timestamp": "2026-12-10",
+      "previous_value": 7258.07,
+      "change_percent": -2.9139977983127747,
+      "change_absolute": -211.5,
       "history": [
+        {
+          "value": 7046.57,
+          "timestamp": "2026-12-10"
+        },
         {
           "value": 7258.07,
           "timestamp": "2026-12-09"
@@ -7163,10 +7167,6 @@
         {
           "value": 6296.79,
           "timestamp": "2025-07-18"
-        },
-        {
-          "value": 6297.36,
-          "timestamp": "2025-07-17"
         }
       ]
     },
@@ -10036,12 +10036,16 @@
       "category": "financial",
       "unit": "index",
       "data_source": "fred",
-      "latest_value": 20.73,
-      "latest_timestamp": "2026-12-09",
-      "previous_value": 21.83,
-      "change_percent": -5.038937242327064,
-      "change_absolute": -1.0999999999999979,
+      "latest_value": 26.23,
+      "latest_timestamp": "2026-12-10",
+      "previous_value": 20.73,
+      "change_percent": 26.531596719729862,
+      "change_absolute": 5.5,
       "history": [
+        {
+          "value": 26.23,
+          "timestamp": "2026-12-10"
+        },
         {
           "value": 20.73,
           "timestamp": "2026-12-09"
@@ -11485,10 +11489,6 @@
         {
           "value": 16.41,
           "timestamp": "2025-07-18"
-        },
-        {
-          "value": 16.52,
-          "timestamp": "2025-07-17"
         }
       ]
     },
@@ -28809,7 +28809,7 @@
       ]
     }
   ],
-  "exported_at": "2026-12-11T12:18:21.476621",
+  "exported_at": "2026-12-11T15:12:30.462022",
   "total_markets": 20,
   "markets_with_data": 20
 }
