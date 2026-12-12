@@ -8602,12 +8602,16 @@
       "category": "financial",
       "unit": "index",
       "data_source": "fred",
-      "latest_value": 23334.34,
-      "latest_timestamp": "2026-12-10",
-      "previous_value": 24063.38,
-      "change_percent": -3.029665824169343,
-      "change_absolute": -729.0400000000009,
+      "latest_value": 23587.96,
+      "latest_timestamp": "2026-12-11",
+      "previous_value": 23334.34,
+      "change_percent": 1.0868959653454908,
+      "change_absolute": 253.61999999999898,
       "history": [
+        {
+          "value": 23587.96,
+          "timestamp": "2026-12-11"
+        },
         {
           "value": 23334.34,
           "timestamp": "2026-12-10"
@@ -10023,10 +10027,6 @@
         {
           "value": 20885.65,
           "timestamp": "2025-07-17"
-        },
-        {
-          "value": 20730.49,
-          "timestamp": "2025-07-16"
         }
       ]
     },
@@ -28809,7 +28809,7 @@
       ]
     }
   ],
-  "exported_at": "2026-12-12T03:15:16.762302",
+  "exported_at": "2026-12-12T06:20:31.849054",
   "total_markets": 20,
   "markets_with_data": 20
 }
