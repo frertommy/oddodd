@@ -6,12 +6,32 @@
       "category": "commodity",
       "unit": "USD/bbl",
       "data_source": "fred",
-      "latest_value": 83.33,
-      "latest_timestamp": "2026-12-15",
-      "previous_value": 84.28,
-      "change_percent": -1.127195064072144,
-      "change_absolute": -0.9500000000000028,
+      "latest_value": 93.05,
+      "latest_timestamp": "2026-12-22",
+      "previous_value": 92.01,
+      "change_percent": 1.1303119226170981,
+      "change_absolute": 1.039999999999992,
       "history": [
+        {
+          "value": 93.05,
+          "timestamp": "2026-12-22"
+        },
+        {
+          "value": 92.01,
+          "timestamp": "2026-12-21"
+        },
+        {
+          "value": 90.39,
+          "timestamp": "2026-12-18"
+        },
+        {
+          "value": 92.59,
+          "timestamp": "2026-12-17"
+        },
+        {
+          "value": 85.39,
+          "timestamp": "2026-12-16"
+        },
         {
           "value": 83.33,
           "timestamp": "2026-12-15"
@@ -1415,26 +1435,6 @@
         {
           "value": 73.98,
           "timestamp": "2025-07-30"
-        },
-        {
-          "value": 73.21,
-          "timestamp": "2025-07-29"
-        },
-        {
-          "value": 70.87,
-          "timestamp": "2025-07-28"
-        },
-        {
-          "value": 69.23,
-          "timestamp": "2025-07-25"
-        },
-        {
-          "value": 70.42,
-          "timestamp": "2025-07-24"
-        },
-        {
-          "value": 69.17,
-          "timestamp": "2025-07-23"
         }
       ]
     },
@@ -1444,12 +1444,32 @@
       "category": "commodity",
       "unit": "USD/bbl",
       "data_source": "eia",
-      "latest_value": 77.73,
-      "latest_timestamp": "2026-12-15",
-      "previous_value": 79.19,
-      "change_percent": -1.8436671296880842,
-      "change_absolute": -1.4599999999999937,
+      "latest_value": 86.64,
+      "latest_timestamp": "2026-12-22",
+      "previous_value": 84.47,
+      "change_percent": 2.5689593938676474,
+      "change_absolute": 2.1700000000000017,
       "history": [
+        {
+          "value": 86.64,
+          "timestamp": "2026-12-22"
+        },
+        {
+          "value": 84.47,
+          "timestamp": "2026-12-21"
+        },
+        {
+          "value": 83.67,
+          "timestamp": "2026-12-18"
+        },
+        {
+          "value": 83.67,
+          "timestamp": "2026-12-17"
+        },
+        {
+          "value": 80.1,
+          "timestamp": "2026-12-16"
+        },
         {
           "value": 77.73,
           "timestamp": "2026-12-15"
@@ -2833,26 +2853,6 @@
         {
           "value": 71.09,
           "timestamp": "2025-07-30"
-        },
-        {
-          "value": 70.27,
-          "timestamp": "2025-07-29"
-        },
-        {
-          "value": 67.81,
-          "timestamp": "2025-07-28"
-        },
-        {
-          "value": 66.38,
-          "timestamp": "2025-07-25"
-        },
-        {
-          "value": 67.16,
-          "timestamp": "2025-07-24"
-        },
-        {
-          "value": 66.05,
-          "timestamp": "2025-07-23"
         }
       ]
     },
@@ -2862,12 +2862,32 @@
       "category": "commodity",
       "unit": "USD/mmbtu",
       "data_source": "eia",
-      "latest_value": 3.29,
-      "latest_timestamp": "2026-12-15",
-      "previous_value": 3.16,
-      "change_percent": 4.113924050632908,
-      "change_absolute": 0.1299999999999999,
+      "latest_value": 2.7,
+      "latest_timestamp": "2026-12-22",
+      "previous_value": 2.99,
+      "change_percent": -9.698996655518394,
+      "change_absolute": -0.29000000000000004,
       "history": [
+        {
+          "value": 2.7,
+          "timestamp": "2026-12-22"
+        },
+        {
+          "value": 2.99,
+          "timestamp": "2026-12-21"
+        },
+        {
+          "value": 3.22,
+          "timestamp": "2026-12-18"
+        },
+        {
+          "value": 3.26,
+          "timestamp": "2026-12-17"
+        },
+        {
+          "value": 3.55,
+          "timestamp": "2026-12-16"
+        },
         {
           "value": 3.29,
           "timestamp": "2026-12-15"
@@ -4247,26 +4267,6 @@
         {
           "value": 3.08,
           "timestamp": "2025-07-29"
-        },
-        {
-          "value": 3.12,
-          "timestamp": "2025-07-28"
-        },
-        {
-          "value": 3.1,
-          "timestamp": "2025-07-25"
-        },
-        {
-          "value": 3.13,
-          "timestamp": "2025-07-24"
-        },
-        {
-          "value": 3.08,
-          "timestamp": "2025-07-23"
-        },
-        {
-          "value": 3.16,
-          "timestamp": "2025-07-22"
         }
       ]
     },
@@ -28809,7 +28809,7 @@
       ]
     }
   ],
-  "exported_at": "2026-12-23T18:11:55.926538",
+  "exported_at": "2026-12-23T21:08:46.030332",
   "total_markets": 20,
   "markets_with_data": 20
 }
