@@ -4276,12 +4276,16 @@
       "category": "commodity",
       "unit": "USD/gallon",
       "data_source": "fred",
-      "latest_value": 3.324,
-      "latest_timestamp": "2026-12-21",
-      "previous_value": 3.393,
-      "change_percent": -2.033598585322722,
-      "change_absolute": -0.06899999999999995,
+      "latest_value": 3.318,
+      "latest_timestamp": "2026-12-28",
+      "previous_value": 3.324,
+      "change_percent": -0.18050541516244836,
+      "change_absolute": -0.005999999999999783,
       "history": [
+        {
+          "value": 3.318,
+          "timestamp": "2026-12-28"
+        },
         {
           "value": 3.324,
           "timestamp": "2026-12-21"
@@ -5737,10 +5741,6 @@
         {
           "value": 2.578,
           "timestamp": "2020-01-06"
-        },
-        {
-          "value": 2.571,
-          "timestamp": "2019-12-30"
         }
       ]
     },
@@ -8610,12 +8610,16 @@
       "category": "financial",
       "unit": "index",
       "data_source": "fred",
-      "latest_value": 14.82,
-      "latest_timestamp": "2026-12-24",
-      "previous_value": 15.68,
-      "change_percent": -5.484693877551017,
-      "change_absolute": -0.8599999999999994,
+      "latest_value": 15.43,
+      "latest_timestamp": "2026-12-28",
+      "previous_value": 14.82,
+      "change_percent": 4.11605937921727,
+      "change_absolute": 0.6099999999999994,
       "history": [
+        {
+          "value": 15.43,
+          "timestamp": "2026-12-28"
+        },
         {
           "value": 14.82,
           "timestamp": "2026-12-24"
@@ -10059,10 +10063,6 @@
         {
           "value": 17.52,
           "timestamp": "2025-08-04"
-        },
-        {
-          "value": 20.38,
-          "timestamp": "2025-08-01"
         }
       ]
     },
@@ -27383,7 +27383,7 @@
       ]
     }
   ],
-  "exported_at": "2026-12-29T12:14:18.303080",
+  "exported_at": "2026-12-29T15:10:11.058916",
   "total_markets": 20,
   "markets_with_data": 19
 }
