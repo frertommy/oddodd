@@ -8586,12 +8586,16 @@
       "category": "financial",
       "unit": "index",
       "data_source": "fred",
-      "latest_value": 15.55,
-      "latest_timestamp": "2026-12-29",
-      "previous_value": 15.43,
-      "change_percent": 0.7777057679844523,
-      "change_absolute": 0.120000000000001,
+      "latest_value": 16.82,
+      "latest_timestamp": "2026-12-30",
+      "previous_value": 15.55,
+      "change_percent": 8.167202572347264,
+      "change_absolute": 1.2699999999999996,
       "history": [
+        {
+          "value": 16.82,
+          "timestamp": "2026-12-30"
+        },
         {
           "value": 15.55,
           "timestamp": "2026-12-29"
@@ -10035,10 +10039,6 @@
         {
           "value": 16.77,
           "timestamp": "2025-08-06"
-        },
-        {
-          "value": 17.85,
-          "timestamp": "2025-08-05"
         }
       ]
     },
@@ -24408,18 +24408,22 @@
       "category": "government",
       "unit": "count",
       "data_source": "fred",
-      "latest_value": 181000.0,
-      "latest_timestamp": "2026-12-19",
-      "previous_value": 181000.0,
-      "change_percent": 0.0,
-      "change_absolute": 0.0,
+      "latest_value": 188000.0,
+      "latest_timestamp": "2026-12-26",
+      "previous_value": 182000.0,
+      "change_percent": 3.296703296703297,
+      "change_absolute": 6000.0,
       "history": [
         {
-          "value": 181000.0,
+          "value": 188000.0,
+          "timestamp": "2026-12-26"
+        },
+        {
+          "value": 182000.0,
           "timestamp": "2026-12-19"
         },
         {
-          "value": 181000.0,
+          "value": 180000.0,
           "timestamp": "2026-12-12"
         },
         {
@@ -25869,10 +25873,6 @@
         {
           "value": 224000.0,
           "timestamp": "2020-01-04"
-        },
-        {
-          "value": 231000.0,
-          "timestamp": "2019-12-28"
         }
       ]
     },
@@ -27351,7 +27351,7 @@
       ]
     }
   ],
-  "exported_at": "2026-12-31T12:14:04.768944",
+  "exported_at": "2026-12-31T15:09:26.655875",
   "total_markets": 20,
   "markets_with_data": 19
 }
